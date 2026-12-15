@@ -456,6 +456,15 @@ MD5 checksum: 0e0622c26df8ad0d7e1b0d7514c1eee3
 
 CHANGE LOG
 
+2026-12-15
+
+-   Infer the plastome backbone tree from codon-aligned plastid coding
+    sequences, with expanded plastome sampling
+-   Constrain the Sanger tree only by plastome-tree nodes with UFBoot >= 90;
+    many shallow topology changes relative to the previous version result from
+    this
+-   Cyatheales now sister to Polypodiales, with Salviniales sister to both
+
 2026-10-22
 
 -   Update to GenBank release 274
