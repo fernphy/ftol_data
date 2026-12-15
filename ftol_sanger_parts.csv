@@ -1,8 +1,8 @@
 locus,start,end
-atpA,1,1827
-atpB,1828,3309
-matK,3310,4887
-rbcL,4888,6315
-rps4,6316,6931
-trnL-trnF,6932,10756
-rps4-trnS,10757,13166
+atpA,1,1787
+atpB,1788,3269
+matK,3270,4842
+rbcL,4843,6267
+rps4,6268,6905
+trnL-trnF,6906,10674
+rps4-trnS,10675,13130

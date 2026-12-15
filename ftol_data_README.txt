@@ -1,4 +1,4 @@
-This ftol_data_README.txt file was generated on 2026-11-11 by Joel Nitta
+This ftol_data_README.txt file was generated on 2026-12-15 by Joel Nitta
 
 --------------------------------------------------------------------------------
 
@@ -118,11 +118,12 @@ The extracted sequences were aligned with MAFFT (Katoh et al. 2002).
 Phylogenetic analysis was done in two steps with maximum-likelihood in IQ-TREE
 (Nguyen et al. 2015). First, a backbone phylogeny (ftol_plastome_con.tre) was
 inferred using a matrix from whole plastome sequences
-(ftol_plastome_alignment.fasta.gz). Next, the backbone tree was used as a
-constraint tree in ML analysis of the “Sanger” dataset (loci commonly obtained
-by Sanger sequencing; ftol_sanger_alignment.fasta.gz); this resulted in a ML
-tree (ftol_sanger_ml.tre) and the extended majority-rule consenus of 1,000
-bootstrap trees (ftol_sanger_con.tre). Molecular dating analysis was carried out
+(ftol_plastome_alignment.fasta.gz). Next, the backbone tree, with nodes of less
+than 90% ultrafast bootstrap support collapsed, was used as a constraint tree in
+ML analysis of the “Sanger” dataset (loci commonly obtained by Sanger
+sequencing; ftol_sanger_alignment.fasta.gz); this resulted in a ML tree
+(ftol_sanger_ml.tre) and the extended majority-rule consenus of 1,000 bootstrap
+trees (ftol_sanger_con.tre). Molecular dating analysis was carried out
 separately on the ML tree and consensus tree each using a set of fossil
 calibration points (ftol_sanger_ml_fossils.csv and ftol_sanger_con_fossils.csv,
 respectively), resulting in ultrametric trees (ftol_sanger_ml_dated.tre and
@@ -144,7 +145,7 @@ ftol_acc_table_long.csv: GenBank accessions used in the FTOL, long format.
 
 Number of variables: 8
 
-Number of cases/rows: 15895
+Number of cases/rows: 15701
 
 Variable list:
 
@@ -161,7 +162,7 @@ Missing data codes: No missing data.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 4b5f753d5057093aae49378be2620a92
+MD5 checksum: 019400535cf0d426a65a651e671d6147
 
 --------------------------------------------------------------------------------
 
@@ -169,7 +170,7 @@ ftol_acc_table_wide.csv: GenBank accessions used in FTOL, wide format.
 
 Number of variables: 13
 
-Number of cases/rows: 6414
+Number of cases/rows: 6648
 
 Variable list:
 
@@ -191,7 +192,7 @@ Missing data codes: ‘NA’ for missing or inapplicable data.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 6ef79f0f807f169278dc0230609dd6e6
+MD5 checksum: 8635dd16726fd03e8f3851188953d6cf
 
 --------------------------------------------------------------------------------
 
@@ -199,7 +200,7 @@ ftol_match_results.csv: Results of taxonomic name matching and resolution.
 
 Number of variables: 7
 
-Number of cases/rows: 7167
+Number of cases/rows: 7173
 
 Variable list:
 
@@ -214,18 +215,18 @@ Variable list:
 --------------------------------------------------------------------------------
 
 ftol_plastome_alignment.fasta.gz: Aligned plastome DNA sequences used to build
-FTOL. In compressed (tar.gz) FASTA format. Includes 79 concatenated loci. The
+FTOL. In compressed (tar.gz) FASTA format. Includes 77 concatenated loci. The
 start and end position (column) of each locus is given in
 ftol_plastome_parts.csv. DNA sequences obtained from GenBank release 274
 (https://ftp.ncbi.nlm.nih.gov/genbank/).
 
-Number of bases (columns): 75381
+Number of bases (columns): 56934
 
-Number of rows (taxa): 1172
+Number of rows (taxa): 1748
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 8e30a323aa4e224e8fcc06c8d2c0c9b8
+MD5 checksum: de8837372c77cfa939205b9c09c4e043
 
 --------------------------------------------------------------------------------
 
@@ -234,11 +235,11 @@ maximum-likelihood from DNA sequences in ftol_plastome_alignment.fasta.gz.
 Extended majority-rule consensus of 1000 bootstrap trees. Rooted on algae
 (Zygnema). In newick format.
 
-Number of tips: 1172
+Number of tips: 1748
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 9a2ab2ed640ca83b534a1db91ee93052
+MD5 checksum: a5911d21444a2935c02d8254136f65a3
 
 --------------------------------------------------------------------------------
 
@@ -247,7 +248,7 @@ sequence alignment.
 
 Number of variables: 3
 
-Number of cases/rows: 79
+Number of cases/rows: 77
 
 Variable list:
 
@@ -259,7 +260,7 @@ Missing data codes: None.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: f07606527787cd733167a11db2f4239f
+MD5 checksum: 8a3bf1e8a6b799c3a72f110406a1f74b
 
 --------------------------------------------------------------------------------
 
@@ -269,13 +270,13 @@ The start and end position (column) of each locus is given in
 ftol_sanger_parts.csv. DNA sequences obtained from GenBank release 274
 (https://ftp.ncbi.nlm.nih.gov/genbank/).
 
-Number of bases (columns): 13166
+Number of bases (columns): 13130
 
-Number of rows (taxa): 6411
+Number of rows (taxa): 6645
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: f20f06e76bfc92f8b390ca779ece4672
+MD5 checksum: 7904b25ae7218a35cc3799c6b2afde8e
 
 --------------------------------------------------------------------------------
 
@@ -286,11 +287,11 @@ Extended majority-rule consensus of 1000 bootstrap trees. Rooted on algae
 fossil calibration points (ftol_sanger_con_fossils.csv) using treePL. In newick
 format.
 
-Number of tips: 6410
+Number of tips: 6644
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: f0af3345e780f1563a61fe8d46bb84c2
+MD5 checksum: 166ccdef04f90ecf9f8edeafa3ed5ed4
 
 --------------------------------------------------------------------------------
 
@@ -338,7 +339,7 @@ Missing data codes: ‘NA’ for missing or inapplicable data.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 580b12a1682de9bbd587b7d451afa23a
+MD5 checksum: 8c78c037d3354fea6720fe486d14a64d
 
 --------------------------------------------------------------------------------
 
@@ -346,11 +347,11 @@ ftol_sanger_con.tre: FTOL consensus phylogeny. Inferred using maximum-likelihood
 from DNA sequences in ftol_plastome_alignment.fasta.gz. Extended majority-rule
 consensus of 1000 bootstrap trees. Rooted on algae (Zygnema). In newick format.
 
-Number of tips: 6411
+Number of tips: 6645
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 1c511b143c270771f6a9407f7e149b48
+MD5 checksum: 47a5ea17768e2be6955b03873b7c961a
 
 --------------------------------------------------------------------------------
 
@@ -360,11 +361,11 @@ Rooted on algae (Zygnema), which was pruned before dating. Divergence times
 estimated with fossil calibration points (ftol_sanger_con_fossils.csv) using
 treePL. In newick format.
 
-Number of tips: 6410
+Number of tips: 6644
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 932f69962807a3c5fdab90d5db8627b2
+MD5 checksum: 20075bd5f80caddbdad0f09a6f0caed7
 
 --------------------------------------------------------------------------------
 
@@ -390,7 +391,7 @@ Missing data codes: ‘NA’ for missing or inapplicable data.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 580b12a1682de9bbd587b7d451afa23a
+MD5 checksum: 8c78c037d3354fea6720fe486d14a64d
 
 --------------------------------------------------------------------------------
 
@@ -398,11 +399,11 @@ ftol_sanger_ml.tre: FTOL maximum-likelihood phylogeny. Inferred using
 maximum-likelihood from DNA sequences in ftol_plastome_alignment.fasta.gz.
 Rooted on algae (Zygnema). In newick format.
 
-Number of tips: 6411
+Number of tips: 6645
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 1c511b143c270771f6a9407f7e149b48
+MD5 checksum: 47a5ea17768e2be6955b03873b7c961a
 
 --------------------------------------------------------------------------------
 
@@ -423,7 +424,7 @@ Missing data codes: None.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 7f93dd8218f0ae3b2a0726c1b48778d0
+MD5 checksum: 2945ec6624a570f4b8606a2b0cdf727b
 
 --------------------------------------------------------------------------------
 
@@ -431,7 +432,7 @@ ftol_sanger_sampling.csv: Taxonomic data of species in FTOL.
 
 Number of variables: 9
 
-Number of cases/rows: 6411
+Number of cases/rows: 6645
 
 Variable list:
 
@@ -449,7 +450,7 @@ Missing data codes: ‘NA’ for missing or inapplicable data.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 0107ef0bcf26bc7519bfeabcb890d9e9
+MD5 checksum: 0e0622c26df8ad0d7e1b0d7514c1eee3
 
 --------------------------------------------------------------------------------
 
