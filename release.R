@@ -29,7 +29,16 @@ last_notes <- system(
   glue::glue('gh release view {last_tag} --json body -q .body'),
   intern = TRUE
 )
-last_gb_release <- stringr::str_match(last_notes, "release (\\d+)")[, 2]
+# `gh release view` returns one element per line of the notes; the GenBank
+# release is on the first line, but later lines (e.g. a patch release's
+# explanation) don't match. Collapse them and take the first match, so
+# multi-line notes don't give NA (which would wrongly bump the minor version).
+last_gb_release <- stringr::str_match(
+  paste(last_notes, collapse = "\n"), "release (\\d+)"
+)[, 2]
+if (is.na(last_gb_release)) {
+  stop("Can't find the GenBank release in the notes of ", last_tag)
+}
 
 ver_parts <- as.integer(strsplit(sub("^v", "", last_tag), "\\.")[[1]])
 if (identical(as.character(gb_release), last_gb_release)) {
