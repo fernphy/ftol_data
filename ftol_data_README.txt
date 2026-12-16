@@ -1,4 +1,4 @@
-This ftol_data_README.txt file was generated on 2026-12-15 by Joel Nitta
+This ftol_data_README.txt file was generated on 2026-12-16 by Joel Nitta
 
 --------------------------------------------------------------------------------
 
@@ -291,7 +291,7 @@ Number of tips: 6644
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 166ccdef04f90ecf9f8edeafa3ed5ed4
+MD5 checksum: 42e5c2d526988f90ef3f225b82e6354a
 
 --------------------------------------------------------------------------------
 
@@ -339,7 +339,7 @@ Missing data codes: ‘NA’ for missing or inapplicable data.
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 8c78c037d3354fea6720fe486d14a64d
+MD5 checksum: 42f3444d3c13985f8bafdb410ed73be5
 
 --------------------------------------------------------------------------------
 
@@ -351,7 +351,7 @@ Number of tips: 6645
 
 Specialized formats or other abbreviations used: None.
 
-MD5 checksum: 47a5ea17768e2be6955b03873b7c961a
+MD5 checksum: 86ce79e3049b0c6965e474f468d4c506
 
 --------------------------------------------------------------------------------
 
@@ -455,6 +455,14 @@ MD5 checksum: 0e0622c26df8ad0d7e1b0d7514c1eee3
 --------------------------------------------------------------------------------
 
 CHANGE LOG
+
+2026-12-16
+
+-   Fix the consensus tree: in previous versions, the files labelled as the
+    consensus tree (undated and dated) were in fact the maximum-likelihood tree.
+    They now contain the extended majority-rule consensus of the ultrafast
+    bootstrap trees, from the same IQ-TREE run as the maximum-likelihood tree,
+    dated with treePL. No other analyses changed
 
 2026-12-15
 

@@ -3,7 +3,7 @@ n_fos,minimum_age,node_calibrated,fossil_taxon,affinities_group,affinities,monop
 80,168.3,stem Lygodium,Stachypteris spicans,stem,Lygodium,Yes,25,12461,12460,Anemia_dentata,Lygodium_articulatum
 37,47.8,stem Asplenium,Asplenium sanshuiense,stem,Asplenium,Yes,351,11212,11211,Asplenium_glenniei,Hymenasplenium_repandulum
 119,129.4,stem Athyrium,Athyrium cretaceum,stem,Athyrium,Yes,104,10796,10795,Athyrium_otophorum,Pseudathyrium_alpestre
-64,346.7,stem Equisetales,Protocalamostachys farringtonii,stem,Equisetales,Yes,23,13252,13139,Botrychium_simplex,Equisetum_bogotense
+64,346.7,stem Equisetales,Protocalamostachys farringtonii,stem,Equisetales,Yes,23,13252,13139,Botrychium_nordicum,Equisetum_bogotense
 36,23.03,stem Acrostichum,Acrostichum palaeoaureum,stem,Acrostichum,Yes,3,6661,6660,Ceratopteris_thalictroides,Acrostichum_danaeifolium
 9,33.9,crown Cibotiaceae,Cibotium oregonense,crown,Cibotiaceae,Yes,11,12374,12373,Cibotium_chamissoi,Cibotium_arachnoideum
 39,86.3,stem Cibotiaceae,Cibotium iwatense,stem,Cibotiaceae,Yes,11,12374,12373,Cibotium_chamissoi,Metaxya_parkeri
@@ -21,7 +21,7 @@ n_fos,minimum_age,node_calibrated,fossil_taxon,affinities_group,affinities,monop
 117,100.5,crown Pteridaceae,Heinrichsia cheilanthoides,crown,Pteridaceae,Yes,975,6658,6657,Doryopteris_collina,Acrostichum_danaeifolium
 4,7.246,crown Drynaria,Aglaomorpha heraclea,crown,Drynaria,Yes,28,8280,8279,Drynaria_hieronymi,Drynaria_volkensii
 11,33.9,stem Dryopteris,Dryopteris guyottii,stem,Dryopteris,Yes,287,8987,8938,Dryopteris_stewartii,Arachniodes_mutica
-63,20.44,stem Elaphoglossum,Elaphoglossum miocenicum,stem,Elaphoglossum,Yes,260,9700,9699,Elaphoglossum_horridulum,Mickelia_scandens
+63,20.44,stem Elaphoglossum,Elaphoglossum miocenicum,stem,Elaphoglossum,Yes,260,9700,9699,Elaphoglossum_confusum,Mickelia_scandens
 136,174.1,stem Equisetum subgen. Paramochaete,Equisetum laterale,stem,Equisetum subgen. Paramochaete,Monotypic,1,NA,13252,Equisetum_arvense,Equisetum_bogotense
 27,56,crown Equisetum subgen. Equisetum,Equisetum cf. oppositum,crown,Equisetum subgen. Equisetum,Yes,11,13254,13253,Equisetum_arvense,Equisetum_pratense
 28,41.2,crown Equisetum subgen. Hippochaete,Equisetum clarnoi,crown,Equisetum subgen. Hippochaete,Yes,11,13264,13253,Equisetum_hyemale,Equisetum_scirpoides
@@ -36,17 +36,17 @@ n_fos,minimum_age,node_calibrated,fossil_taxon,affinities_group,affinities,monop
 92,100.5,stem Monachosorum,Krameropteris resinatus,stem,Monachosorum,Yes,6,11770,11650,Microlepia_izu-peninsulae,Monachosorum_maximowiczii
 93,56,stem Onoclea,Onoclea sensibilis,stem,Onoclea,Monotypic,1,NA,10785,Onocleopsis_hintonii,Onoclea_sensibilis
 94,93.9,stem Ophioglossum,Ophioglossum senomanicum,stem,Ophioglossum,No,33,13216,13198,Ophioglossum_thermale,Ophioglossum_bergianum
-86,307,stem Marattiaceae,Radstockia kidsonii,stem,Marattiaceae,Yes,129,13011,6650,Oreogrammitis_forbesiana,Eupodium_pittieri
-131,407.6,stem Euphyllophytes,Eophyllophyton bellum,stem,Euphyllophytes,Yes,6638,6648,6647,Oreogrammitis_forbesiana,Lycopodium_clavatum
-140,129.4,stem Dryopteridaceae,Dryopterites beishanensis,stem,Dryopteridaceae,Yes,1158,8934,7636,Oreogrammitis_forbesiana,Parapolystichum_barterianum
-56,174.1,stem Cyatheales,Coniopteris lobata,stem,Cyatheales,Yes,444,11961,6655,Oreogrammitis_forbesiana,Thyrsopteris_elegans
+86,307,stem Marattiaceae,Radstockia kidsonii,stem,Marattiaceae,Yes,129,13011,6650,Oreogrammitis_halconensis,Eupodium_pittieri
+131,407.6,stem Euphyllophytes,Eophyllophyton bellum,stem,Euphyllophytes,Yes,6638,6648,6647,Oreogrammitis_halconensis,Lycopodium_clavatum
+140,129.4,stem Dryopteridaceae,Dryopterites beishanensis,stem,Dryopteridaceae,Yes,1158,8934,7636,Oreogrammitis_halconensis,Parapolystichum_barterianum
+56,174.1,stem Cyatheales,Coniopteris lobata,stem,Cyatheales,Yes,444,11961,6655,Oreogrammitis_halconensis,Thyrsopteris_elegans
 95,93.9,stem Osmunda,Osmunda granulata,stem,Osmunda,Yes,5,12998,12997,Osmunda_lancea,Plenasium_angustifolium
 98,83.6,stem Regnellidium,Regnellidium upatoensis,stem,Regnellidium,Monotypic,1,NA,12439,Pilularia_americana,Regnellidium_diphyllum
 79,125,stem Loxsomataceae,Loxsomopteris anasilla,stem,Loxsomataceae,Yes,2,12403,12390,Plagiogyria_japonica,Loxsomopsis_pearcei
 105,145,stem Thyrsopteridaceae,Oguracaulis banksii,stem,Thyrsopteridaceae,Monotypic,1,NA,12389,Plagiogyria_japonica,Thyrsopteris_elegans
 33,15.97,crown Pleopeltis,Pleopeltis dominicensis,crown,Pleopeltis,No,61,8143,8142,Pleopeltis_murorum,Pleopeltis_tridens
 97,27.82,stem Polypodium s.l.,Polypodium radonii,stem,Polypodium s.l.,No,36,8247,8141,Pleopeltis_murorum,Pleurosoriopsis_makinoi
-114,23.03,stem Polystichum,Polystichum pacltovae,stem,Polystichum,Yes,220,9297,9274,Polystichum_transkeiense,Cyrtomium_guizhouense
+114,23.03,stem Polystichum,Polystichum pacltovae,stem,Polystichum,Yes,220,9297,9274,Polystichum_discretum,Cyrtomium_guizhouense
 35,66,stem Acrostichum+Ceratopteris,Acrostichum intertrappeum,stem,Acrostichum+Ceratopteris,Yes,11,6660,6659,Pteris_kiuschiuensis,Acrostichum_danaeifolium
 38,83.6,stem Azolla,Glomerisporites pupus,stem,Azolla,Yes,6,12455,12443,Salvinia_auriculata,Azolla_nilotica
 113,86.3,crown Schizaeaceae,Paralygodium meckertii,crown,Schizaeaceae,Yes,24,12486,12485,Schizaea_dichotoma,Actinostachys_digitata
